@@ -1,0 +1,27 @@
+name: detection_yolo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.15
+  - pip=26.1.2
+  - pyyaml=6.0.3
+  - pillow=12.3.0
+  - numpy=2.4.6
+  - colorama=0.4.6
+  - psutil=7.2.2
+  - requests=2.34.2
+  - tornado=6.5.7
+  - pip:
+      - ultralytics==8.4.87
+      - ultralytics-thop==2.0.20
+      - torch==2.12.1+cu130
+      - torchvision==0.27.1+cu130
+      - opencv-python==5.0.0.93
+      - streamlit>=1.35.0
+      - gdown>=5.0.0
+      - matplotlib==3.11.0
+      - tqdm==4.68.3
+      - sympy==1.14.0
+      - networkx==3.6.1
+      - scipy>=1.10.0
