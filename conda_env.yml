@@ -1,0 +1,23 @@
+name: detection_yolo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - ipykernel
+  - jupyter
+  - notebook
+  - pyyaml
+  - tqdm
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu130
+      - torch==2.12.1+cu130
+      - torchvision==0.27.1+cu130
+      - ultralytics==8.4.87
+      - ultralytics-thop==2.0.20
+      - opencv-python==5.0.0.93
+      - matplotlib==3.11.0
+      - numpy==2.4.6
+      - jupytext==1.19.4
+      - kaggle==2.2.3

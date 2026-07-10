@@ -221,3 +221,5 @@ dataset/
 artifacts/
 src/artifacts/
 runs/
+.virtual_documents/
+visdrone-dataset.zip

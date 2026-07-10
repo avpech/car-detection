@@ -4,6 +4,10 @@
 
 Доступен по адресу https://avpech-car-detector.streamlit.app
 
+Веса моделей:
+- https://drive.google.com/file/d/1gg2qWO1PurVhFUGZwoBEKfGGyG2lt1lO/view?usp=drive_link
+- https://drive.google.com/file/d/1H68XbZaksnKRZ0BDkw9GAdmRt8sAP3H8/view?usp=drive_link
+
 ---
 ### Стек технологий:
 - Python
@@ -77,6 +81,6 @@ docker-compose up
 Для создания окружения в anaconda
 
 ```bash
-conda env create -f environment.yml -n env_name
+conda env create -f conda_env.yml -n env_name
 conda activate env_name
 ```
