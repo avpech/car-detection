@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.12.1
+torchvision==0.27.1
+ultralytics==8.4.87
+numpy==2.4.6
+streamlit==1.59.1
+gdown==6.1.0
