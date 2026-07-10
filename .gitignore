@@ -220,3 +220,4 @@ __marimo__/
 dataset/
 artifacts/
 src/artifacts/
+runs/
