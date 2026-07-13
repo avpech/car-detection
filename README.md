@@ -77,7 +77,7 @@ docker-compose up
 
 ### Тетрадки jupyter
 
-Окружение для тетрадок в `environment.yml`
+Окружение для тетрадок в `conda_env.yml`
 Для создания окружения в anaconda
 
 ```bash
